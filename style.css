@@ -1,0 +1,76 @@
+.container{
+
+   width: 650px;
+    text-align: center;
+    margin: 90px auto;
+   
+}
+
+h1{
+    font-size: 50px;
+    font-family: cursive;
+}
+
+.userDeatils{
+    padding: 20px;
+    font-size: 30px;
+    font-family:'Times New Roman', Times, serif;
+}
+
+.userDeatils input {
+  width: 200px;
+  padding: 6px;
+  font-size: 20px;
+  border-radius: 5px;
+  margin-left: 6px;
+}
+#submit{
+    font-size: 30px;
+    font-family:'Times New Roman', Times, serif;
+    border-radius: 10px;
+    margin-top: -10px;
+    width: 270px;
+    padding: 8px;
+    cursor: pointer;
+}
+.message{
+    margin: 20px 0;
+    font-size: 40px;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif
+
+}
+.board{
+    display: grid;
+    grid-template-columns: repeat(3,180px);
+
+    grid-auto-rows: 180px;
+    justify-content: center;
+    margin-top: 12px;
+    
+}
+.cell
+{
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border: 2px solid #333;
+    font-size: 80px;
+   background: #FDACAC;
+   font-family: cursive;
+}
+.board,.message{
+    display: none;
+}
+.disabled{
+    pointer-events: none;
+}
+.winner
+{
+    background-color: rgb(5, 102, 29);
+    color: white;
+}
+.container{
+    background-color: aquamarine;
+}
+
+
